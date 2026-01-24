@@ -5,7 +5,7 @@ int main()
 {
     double num1, num2, result;
     char op;
-    cout << "Welcome to the calculator" << endl;
+    cout << "Welcome to the my calculator" << endl;
     while (true)
     {
         cout << "Use +, -, *, /, or e for exit: ";
@@ -37,7 +37,7 @@ int main()
                     cout << "Division by zero is not valid" << endl;
                 break;
             default:
-                cout << "Invalid operator" << endl;
+                cout << "Invalid operator, Please choose from the given options" << endl;
         }
     }
     return 0;
